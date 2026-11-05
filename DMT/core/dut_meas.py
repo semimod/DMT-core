@@ -94,13 +94,15 @@ class DutMeas(DutView):
         database_dir,
         name,
         dut_type,
+        *,
+        reference_node,
         wafer=None,
         die=None,
         ndevices=1,
         deemb_name=None,
         **kwargs,
     ):
-        super().__init__(database_dir, name, dut_type, **kwargs)
+        super().__init__(database_dir, name, dut_type, reference_node=reference_node, **kwargs)
         self.wafer = wafer
         self.die = die
         self.ndevices = ndevices
